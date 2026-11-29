@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toán Học Cấp 2 - Học Là Giỏi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Thư viện hiển thị công thức toán học -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📐 Toán Học Cấp 2</h1>
+            <p>Hệ thống kiến thức & bài tập theo chương trình Bộ GD&ĐT Việt Nam</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <button class="nav-btn active" onclick="showSection('home')">Trang chủ</button>
+            <button class="nav-btn" onclick="showSection('grade', 6)">Lớp 6</button>
+            <button class="nav-btn" onclick="showSection('grade', 7)">Lớp 7</button>
+            <button class="nav-btn" onclick="showSection('grade', 8)">Lớp 8</button>
+            <button class="nav-btn" onclick="showSection('grade', 9)">Lớp 9</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- SECTION: TRANG CHỦ -->
+        <section id="home-section" class="active-section">
+            <div class="hero">
+                <h2>Chào mừng bạn đến với kho tàng kiến thức Toán học!</h2>
+                <p>Hãy chọn khối lớp bên trên để bắt đầu hành trình chinh phục môn Toán.</p>
+                <div class="features">
+                    <div class="feature-card">📚 Lý thuyết trọng tâm</div>
+                    <div class="feature-card">✏️ Bài tập ví dụ có lời giải</div>
+                    <div class="feature-card">🧮 Hỗ trợ công thức Toán học</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: DANH SÁCH CHUYÊN ĐỀ THEO LỚP -->
+        <section id="grade-section" class="hidden-section">
+            <h2 id="grade-title">Chương trình Lớp X</h2>
+            <div id="topic-list" class="grid-container">
+                <!-- Các chủ đề sẽ được JS render vào đây -->
+            </div>
+        </section>
+
+        <!-- SECTION: CHI TIẾT CHUYÊN ĐỀ -->
+        <section id="detail-section" class="hidden-section">
+            <button class="back-btn" onclick="goBack()">← Quay lại danh sách</button>
+            <h2 id="detail-title">Tên chuyên đề</h2>
+            
+            <div class="content-box">
+                <h3>📖 Lý thuyết trọng tâm</h3>
+                <div id="detail-theory"></div>
+            </div>
+
+            <div class="content-box">
+                <h3>✏️ Ví dụ minh họa</h3>
+                <div id="detail-example"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Toán Học Cấp 2. Xây dựng vì sự nghiệp giáo dục Việt Nam.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
